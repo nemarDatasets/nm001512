@@ -1,0 +1,101 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Hirsch, Joy": {
+      "orcid": "0000-0002-1418-6489",
+      "affiliations": [
+        {
+          "name": "Yale University",
+          "identifier": "https://ror.org/03v76x132",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5061/dryad.zpc866tct",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1162/imag_a_00027",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001512",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001512",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "National Institute of Mental Health",
+      "award_number": "R01MH107513"
+    },
+    {
+      "funder_name": "National Institute of Mental Health",
+      "award_number": "R01MH119430"
+    },
+    {
+      "funder_name": "National Institute of Mental Health",
+      "award_number": "R01MH111629"
+    },
+    {
+      "funder_name": "China Scholarship Council",
+      "award_number": "201906140133"
+    },
+    {
+      "funder_name": "National Institute on Deafness and Other Communication Disorders",
+      "award_number": "R37HD090153"
+    }
+  ],
+  "title": "Separable processes for live “in-person” and “zoom-like” faces",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "1.39 GB (84 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "A hyperscanning functional near-infrared spectroscopy (fNIRS) dataset comparing neural processes during live in-person face-to-face interaction and zoom-like (video-mediated) face viewing. It contains oxygenated and deoxygenated haemoglobin concentration changes from 14 participant pairs recorded with a Shimadzu LABNIRS system across face-to-face, face viewing, skype and zoom-face tasks. The data are a BIDS-NIRS (SNIRF) derivative conversion of the public Dryad release.",
+  "methods_description": "fNIRS was recorded with a Shimadzu LABNIRS system at about 30.3 Hz using three wavelengths (780, 805, 830 nm) and 60 channels per participant, with both partners of a pair recorded in the same file. Optode distance was 2.75 or 3 cm depending on head circumference. Light absorption was converted to oxy- and deoxyhaemoglobin concentrations with the Beer-Lambert equation.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "hyperscanning"
+    },
+    {
+      "term": "face processing"
+    },
+    {
+      "term": "social interaction"
+    },
+    {
+      "term": "live face-to-face interaction"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    }
+  ],
+  "source_hash": "97676f418573e59691990b32be24b38bfa667537ef219d50165a116a40181019"
+}
