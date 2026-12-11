@@ -1,0 +1,68 @@
+{
+  "TaskName": "faceviewing",
+  "SamplingFrequency": 30.303,
+  "NIRSChannelCount": 240,
+  "NIRSSourceOptodeCount": 120,
+  "NIRSDetectorOptodeCount": 120,
+  "RecordingDuration": 190.146,
+  "RecordingType": "continuous",
+  "MiscChannelCount": 120,
+  "FactsProvenance": {
+    "device": {
+      "Value": "Shimadzu LABNIRS",
+      "Confidence": "stated",
+      "Source": "release README.md (Dryad doi:10.5061/dryad.zpc866tct)",
+      "Quote": "The data include functional near-infrared spectroscopic (FNIRS) recorded with a Shimadzu LABNIRS"
+    },
+    "hb_unit": {
+      "Value": "mM*cm",
+      "Confidence": "software-convention",
+      "Source": "https://www.shimadzu.com/an/sites/shimadzu.com.an/files/pim/pim_document_file/brochures/22410/c297-e089.pdf (Shimadzu brochure C297-E089C, copy R6/facts/fu1/sources/c297-e089.pdf); Noah et al. 2015 JoVE 100:e52116, doi:10.3791/52116, PMC4544944 (LABNIRS; Hirsch lab + Shimadzu co-authors)",
+      "Quote": "Brochure p.4 \"the change in Hb (change in Hb concentration multiplied by the path length) is determined instead\"; p.13 axis \"Hb concentration fluctuations (mM cm)\"; Noah 2015: \"total-Hb) concentration changes as ΔoxyHb, ΔdeoxyHb, and ΔtotalHb respectively in an arbitrary unit (μM cm) using the following equations: ΔoxyHb = -1.4887 × Δabs 780 + 0.5970 × Δabs 805 + 1.4847 × Δabs 830\"",
+      "Note": "Release README: 'Shimadzu LABNIRS ... 6 files with the Raw NIRS data converted to plain text format in a CSV structure'; header row 'time,flag,mark,OxyHb,DeoxyHb,TotalHb,...' (Shimadzu LABNIRS export column names, as in dryad dz08kps16). All 83 files: max |OxyHb + DeoxyHb - TotalHb| <= 1e-6 (vendor triplet, not rescaled), median |x| per file 0.010-0.040, max |x| 6.3-16.6 (goal300 lane inspection log R6/logs/g3c-zpc866-stats.log (script R6/goal300/convert/insp/ba_lab_stats.py)), the Shimadzu mM cm scale. Noah 2015 labels the unit \"μM cm\" but its coefficients are the mM^-1 cm^-1 pseudo-inverse (R6/facts/fu1/coef_check.txt); the brochure axis \"mM cm\" decides. Paper: 'converted to concentrations of OxyHb and deOxyHb using the Beer-Lambert equation' (no unit)."
+    },
+    "wavelengths": {
+      "Value": [
+        780,
+        805,
+        830
+      ],
+      "Confidence": "paper",
+      "Source": "https://doi.org/10.1162/imag_a_00027 (Zhao et al. 2023 Imaging Neuroscience, PMC12007548; associated article of the Dryad release)",
+      "Quote": "Each emitter transmitted three wavelengths of light, 780, 805, and 830 nm, and each detector measured the amount of light that was not absorbed."
+    },
+    "sampling_frequency": {
+      "Value": 30.3,
+      "Confidence": "derived-from-data",
+      "Source": "goal300 lane inspection log R6/logs/g3c-zpc866-stats.log (script R6/goal300/convert/insp/ba_lab_stats.py)",
+      "Quote": "time column step 0.0330 s (min = max) in all 83 files",
+      "Note": "1/0.033 s = 30.3 Hz. The paper states 'at a sampling rate of 123 ms (8.13 Hz)', which does not match these exports."
+    },
+    "layout": {
+      "Value": "row1 CH<k> labels, row2 time,flag,mark,OxyHb,DeoxyHb,TotalHb x 120 channels (two partners, 60 each per paper); col2 trigger, col3 unused",
+      "Confidence": "derived-from-data",
+      "Source": "goal300 lane inspection log R6/logs/g3c-zpc866-stats.log (script R6/goal300/convert/insp/ba_lab_stats.py)",
+      "Quote": "shape (5761, 363): 3 + 120 x 3 columns; column 'mark' all zero in all 83 files",
+      "Note": "Paper: 'Optodes consisting of 40 emitters and 40 detectors were placed on each participant ... providing a total of 60 acquisition channels per participant.'"
+    },
+    "channel_kinds": {
+      "Value": "per channel HbO, HbR, HbT",
+      "Confidence": "stated",
+      "Source": "header row 2 of every NIRS csv of the release (Shimadzu LABNIRS export)",
+      "Quote": "time,flag,mark,OxyHb,DeoxyHb,TotalHb,OxyHb,DeoxyHb,TotalHb"
+    },
+    "path_length": {
+      "Value": {
+        "sd_distance_mm": "27.5 (head circ. <56.5 cm) or 30 (>56.5 cm)",
+        "dpf": null
+      },
+      "Confidence": "paper",
+      "Source": "https://doi.org/10.1162/imag_a_00027 (Zhao et al. 2023 Imaging Neuroscience, PMC12007548; associated article of the Dryad release)",
+      "Quote": "The distance between optodes was 2.75 cm or 3 cm, respectively, for participants with head circumferences less than 56.5 cm or greater than 56.5 cm."
+    }
+  },
+  "Manufacturer": "Shimadzu",
+  "ManufacturersModelName": "LABNIRS",
+  "CapManufacturersModelName": "custom",
+  "SNIRFContainerNotes": "Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered."
+}
