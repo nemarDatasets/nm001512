@@ -1,2 +1,4 @@
 1.0.0 2026-12-15
-  - Clean-history BIDS release with scrubbed recording headers, regular-Git NeuralReport QC, and verified SourceDatasets/EthicsApprovals.
+  - NEMAR BIDS conversion of Dryad separable processes for live in-person and zoom-like faces (DOI 10.5061/dryad.zpc866tct v3): 83 SNIRF recordings, 4.444 h, CC0-1.0.
+  - Fixes: removed private twin ID leak nm000911 from GeneratedBy CodeURL, fixed spliced EthicsApprovals duplicate fragment, corrected SourceDatasets Version from 1 to 3 (Dryad upstream v3), removed dead code/processing and internal R6 path references from README and 83 nirs.json sidecars, fixed README contradictions about channels.tsv units (now correctly mM*cm) and omitted file counts (137 CSV etc), removed unresolved QC flag, normalized README.md (removed bare README), ensured .gitattributes has derivatives/neuralreport/** annex.largefiles=nothing, set Version 1.0.0.
+

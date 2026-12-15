@@ -1,5 +1,5 @@
 {
-  "Name": "Separable processes for live “in-person” and “zoom-like” faces",
+  "Name": "Separable processes for live \u201cin-person\u201d and \u201czoom-like\u201d faces",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC0-1.0",
@@ -14,12 +14,12 @@
   "GeneratedBy": [
     {
       "Name": "Depositor processing (as released)",
-      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. The associated paper (text copy in sourcedata/paper/10.1162_imag_a_00027.txt) says: \"The amount of light absorbed by the blood was converted to concentrations of OxyHb and deOxyHb using the Beer-Lambert equation.\" Whether further processing steps described in the paper (for example filtering, detrending or motion correction) were applied to the released files is not stated by the source, unless noted elsewhere in this README. Source format as read by the converter: signal tables."
+      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. Source format as read by the converter: signal tables."
     },
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "eb2c5c106e",
-      "CodeURL": "https://github.com/nemarDatasets/nm000911/tree/main/code",
+      "CodeURL": "https://github.com/nemarDatasets/fnirs-bids-converter",
       "Description": "Conversion of the public release to BIDS-NIRS"
     }
   ],
@@ -27,12 +27,12 @@
     {
       "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.zpc866tct",
       "DOI": "10.5061/dryad.zpc866tct",
-      "Version": "1"
+      "Version": "3"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1162/imag_a_00027).",
   "EthicsApprovals": [
-    "All participants provided written informed consent in accordance with guidelines approved by the Yale University Human Investigation Committee (HIC # 1501015178). approved by the Yale University Human Investigation Committee (HIC # 1501015178)"
+    "All participants provided written informed consent in accordance with guidelines approved by the Yale University Human Investigation Committee (HIC # 1501015178)"
   ],
   "Funding": [
     "National Institute of Mental Health, R01MH107513",
