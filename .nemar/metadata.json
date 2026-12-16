@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Separable processes for live “in-person” and “zoom-like” faces",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 14 participants viewing live in-person faces versus live Zoom-like (video) faces, used to test whether the two kinds of face processing are separable. This copy converts the Dryad release to BIDS-NIRS, holding oxygenated and deoxygenated hemoglobin concentration changes (83 SNIRF recordings) rather than raw light intensities.",
-  "methods_description": "fNIRS recordings of HbO and HbR concentration changes were collected while participants viewed live and Zoom-like faces. The original CSV signal tables were converted to SNIRF with values left unchanged and no additional filtering or resampling.",
+  "description": "Dual-brain functional near-infrared spectroscopy (fNIRS) hyperscanning data from 14 dyads (28 participants) viewing live in-person faces versus video-based 'Zoom-like' faces. The release provides oxygenated and deoxygenated haemoglobin concentration changes recorded with a Shimadzu LABNIRS continuous-wave system at 30.3 Hz, converted to BIDS-NIRS from the public Dryad release. It supports investigation of separable neural processes for live versus screen-mediated face interaction.",
+  "methods_description": "Simultaneous dual-brain recordings were acquired with a Shimadzu LABNIRS continuous-wave fNIRS system at 30.303 Hz. Each partner wore 40 emitters and 40 detectors, giving 60 channels per participant. Tasks compared live face-to-face viewing with Zoom-like video viewing. The released HbO/HbR concentration tables were converted unchanged to SNIRF.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -23,16 +23,16 @@
       "term": "fNIRS"
     },
     {
+      "term": "hyperscanning"
+    },
+    {
       "term": "face processing"
     },
     {
-      "term": "live social interaction"
+      "term": "social interaction"
     },
     {
-      "term": "Zoom-like faces"
-    },
-    {
-      "term": "hemoglobin concentration"
+      "term": "Zoom-like video"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -97,7 +97,8 @@
     ".json",
     ".md",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "375d9383529f4dd28ac1b1d61f9ab803eee3e622a02fb34bca34093fcffa7ad4"
+  "source_hash": "59ef881d8f56159a599dbb4dc46113e8c4b0b9414b4c1e1d32ca8efa17f80d3a"
 }
