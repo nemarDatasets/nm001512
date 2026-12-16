@@ -7,7 +7,7 @@ NEMAR copy of a public fNIRS data release measuring live in-person vs Zoom-like 
 
 ## Original description (repository metadata)
 
-Separable processes for live in-person and zoom-like faces - fNIRS study of 14 participants viewing live vs video faces.
+Separable processes for live in-person and zoom-like faces — dual-brain fNIRS hyperscanning study of 28 participants in 14 interacting dyads viewing live in-person vs video ("Zoom-like") faces.
 
 ## Citation and contact
 
@@ -27,17 +27,26 @@ Hirsch, Joy, et al. Separable processes for live in-person and zoom-like faces. 
 
 ## At a glance
 
-- 14 participants; 83 SNIRF recordings; task experimental paradigm with live vs zoom-like faces; sampling rate as stated by release; device unspecified but fNIRS.
+- **14 dyads (28 individual participants; 2 simultaneously recorded partners per dyad)**; 83 dual-brain SNIRF recordings; live in-person vs Zoom-like face-gaze paradigm; 30.303 Hz sampling rate; Shimadzu LABNIRS continuous-wave fNIRS.
+
+## Dyad scope and channel-to-partner mapping
+
+- **Release IDs denote dyads (pairs), not single individuals:** Each BIDS subject directory (`sub-01` through `sub-14`) corresponds to one interacting dyad (2 participants) from the pinned Dryad v3 release (`doi:10.5061/dryad.zpc866tct`, 28 participants in 14 dyads).
+- **Both partners are retained in every recording:** Every one of the 83 SNIRF files (5 runs for `sub-01`, 6 runs each for `sub-02`–`sub-14`) preserves the full simultaneous dual-brain Shimadzu LABNIRS export containing **both partners** (120 optode channels × 3 hemoglobin signals = 360 channels per file: 120 `NIRSCWHBO`, 120 `NIRSCWHBR`, and 120 `MISC` [HbT]). Neither partner was dropped.
+- **Channel mapping to anonymous partner roles:** Per the associated paper (Zhao et al., 2023, *Imaging Neuroscience*, `doi:10.1162/imag_a_00027`), each partner wore 40 emitters and 40 detectors yielding 60 acquisition channels per participant (120 optode channels per dyad):
+  - **Partner A (anonymous partner 1):** optode channels `S1_D1` through `S60_D60` (source CSV `CH1`–`CH60`; `S1_D1 hbo`..`S60_D60 hbo`, `S1_D1 hbr`..`S60_D60 hbr`, and `S1_D1 hbt`..`S60_D60 hbt`).
+  - **Partner B (anonymous partner 2):** optode channels `S61_D61` through `S120_D120` (source CSV `CH61`–`CH120`; `S61_D61 hbo`..`S120_D120 hbo`, `S61_D61 hbr`..`S120_D120 hbr`, and `S61_D61 hbt`..`S120_D120 hbt`).
+  - Both partners within each dyad are anonymous; the upstream Dryad v3 fNIRS files do not assign individual demographic or identifying labels to Partner A vs Partner B (cohort-level composition reported in the study methods: 6 mixed-gender, 6 female-female, and 2 male-male pairs).
 
 ## Contents of this copy
 
-- Recordings converted: 83 SNIRF recordings from 14 participants; total duration 4.444 h.
-- Tasks: experimental face processing (live in-person vs zoom-like).
-- BIDS channel types: NIRSCWHBO and NIRSCWHBR, 360 channels per recording? Actual channel counts from files reflect probe layout; units mM*cm (verified from SNIRF dataUnit and channels.tsv: mM.cm / mM*cm).
+- Recordings converted: 83 dual-brain SNIRF recordings across 14 dyads (28 individual participants); total duration 4.444 h.
+- Tasks: experimental face processing (live in-person vs zoom-like: `facetoface`, `faceviewing`, `skype`, `zoomface`).
+- BIDS channel types: 360 channels per recording — 120 `NIRSCWHBO` (`S1_D1 hbo`–`S120_D120 hbo`), 120 `NIRSCWHBR` (`S1_D1 hbr`–`S120_D120 hbr`), and 120 `MISC` (`S1_D1 hbt`–`S120_D120 hbt`); units `mM.cm` (`mM*cm`).
 
 ## Participants
 
-- participants.tsv lists 14 participants (sub-01 to sub-14).
+- `participants.tsv` lists the 14 dyad IDs (`sub-01` to `sub-14`), with `entity_type = dyad` and `n_partners = 2` (28 individual participants total, 2 anonymous partners per dyad).
 
 ## Conversion
 

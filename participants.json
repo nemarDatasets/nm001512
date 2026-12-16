@@ -1,5 +1,14 @@
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "BIDS subject label denoting one interacting dyad (pair of 2 simultaneously recorded anonymous participants; 14 dyads = 28 individual participants total). Each recording contains both partners: optode channels S1_D1 through S60_D60 correspond to anonymous Partner A and S61_D61 through S120_D120 correspond to anonymous Partner B."
+  },
+  "entity_type": {
+    "Description": "Recording unit represented by participant_id.",
+    "Levels": {
+      "dyad": "Interacting pair of two simultaneously recorded participants (dual-brain fNIRS hyperscanning)."
+    }
+  },
+  "n_partners": {
+    "Description": "Number of individual human participants simultaneously recorded in each file for this dyad (both partners retained: 60 optode channels per partner, 120 optode channels / 360 hemoglobin channels total)."
   }
 }

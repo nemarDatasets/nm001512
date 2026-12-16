@@ -1,15 +1,15 @@
-participant_id
-sub-01
-sub-02
-sub-03
-sub-04
-sub-05
-sub-06
-sub-07
-sub-08
-sub-09
-sub-10
-sub-11
-sub-12
-sub-13
-sub-14
+participant_id	entity_type	n_partners
+sub-01	dyad	2
+sub-02	dyad	2
+sub-03	dyad	2
+sub-04	dyad	2
+sub-05	dyad	2
+sub-06	dyad	2
+sub-07	dyad	2
+sub-08	dyad	2
+sub-09	dyad	2
+sub-10	dyad	2
+sub-11	dyad	2
+sub-12	dyad	2
+sub-13	dyad	2
+sub-14	dyad	2
