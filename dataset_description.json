@@ -1,5 +1,5 @@
 {
-  "Name": "Separable processes for live \u201cin-person\u201d and \u201czoom-like\u201d faces",
+  "Name": "Separable processes for live “in-person” and “zoom-like” faces",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC0-1.0",
@@ -17,10 +17,8 @@
       "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. Source format as read by the converter: signal tables."
     },
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
-      "Version": "eb2c5c106e",
-      "CodeURL": "https://github.com/nemarDatasets/fnirs-bids-converter",
-      "Description": "Conversion of the public release to BIDS-NIRS"
+      "Name": "BIDS-NIRS SNIRF converter",
+      "Description": "Conversion of the public Dryad fNIRS release to BIDS-NIRS (SNIRF)."
     }
   ],
   "SourceDatasets": [
@@ -41,5 +39,5 @@
     "China Scholarship Council, 201906140133",
     "National Institute on Deafness and Other Communication Disorders, R37HD090153"
   ],
-  "Version": "1.0.0"
+  "Version": "1.0.1"
 }
