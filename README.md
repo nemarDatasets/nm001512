@@ -32,7 +32,7 @@ Hirsch, Joy, et al. Separable processes for live in-person and zoom-like faces. 
 ## Dyad scope and channel-to-partner mapping
 
 - **Release IDs denote dyads (pairs), not single individuals:** Each BIDS subject directory (`sub-01` through `sub-14`) corresponds to one interacting dyad (2 participants) from the pinned Dryad v3 release (`doi:10.5061/dryad.zpc866tct`, 28 participants in 14 dyads).
-- **Both partners are retained in every recording:** Every one of the 83 SNIRF files (5 runs for `sub-01`, 6 runs each for `sub-02`–`sub-14`) preserves the full simultaneous dual-brain Shimadzu LABNIRS export containing **both partners** (120 optode channels × 3 hemoglobin signals = 360 channels per file: 120 `NIRSCWHBO`, 120 `NIRSCWHBR`, and 120 `MISC` [HbT]). Neither partner was dropped.
+- **Both partners are retained in every recording:** Every one of the 83 SNIRF files (5 runs for `sub-01`, 6 runs each for `sub-02`–`sub-14`) preserves the full simultaneous dual-brain Shimadzu LABNIRS export containing **both partners**. Each SNIRF has **360 total channels = 240 NIRS channels + 120 MISC channels**: the 240 NIRS channels are 120 `NIRSCWHBO` (HbO) and 120 `NIRSCWHBR` (HbR), matching `NIRSChannelCount: 240` in each `*_nirs.json` and the 240 signal channels in `derivatives/neuralreport/README.md`; the 120 MISC channels are HbT (`S1_D1 hbt`–`S120_D120 hbt`), matching `MiscChannelCount: 120`. Neither partner was dropped.
 - **Channel mapping to anonymous partner roles:** Per the associated paper (Zhao et al., 2023, *Imaging Neuroscience*, `doi:10.1162/imag_a_00027`), each partner wore 40 emitters and 40 detectors yielding 60 acquisition channels per participant (120 optode channels per dyad):
   - **Partner A (anonymous partner 1):** optode channels `S1_D1` through `S60_D60` (source CSV `CH1`–`CH60`; `S1_D1 hbo`..`S60_D60 hbo`, `S1_D1 hbr`..`S60_D60 hbr`, and `S1_D1 hbt`..`S60_D60 hbt`).
   - **Partner B (anonymous partner 2):** optode channels `S61_D61` through `S120_D120` (source CSV `CH61`–`CH120`; `S61_D61 hbo`..`S120_D120 hbo`, `S61_D61 hbr`..`S120_D120 hbr`, and `S61_D61 hbt`..`S120_D120 hbt`).
@@ -42,7 +42,7 @@ Hirsch, Joy, et al. Separable processes for live in-person and zoom-like faces. 
 
 - Recordings converted: 83 dual-brain SNIRF recordings across 14 dyads (28 individual participants); total duration 4.444 h.
 - Tasks: experimental face processing (live in-person vs zoom-like: `facetoface`, `faceviewing`, `skype`, `zoomface`).
-- BIDS channel types: 360 channels per recording — 120 `NIRSCWHBO` (`S1_D1 hbo`–`S120_D120 hbo`), 120 `NIRSCWHBR` (`S1_D1 hbr`–`S120_D120 hbr`), and 120 `MISC` (`S1_D1 hbt`–`S120_D120 hbt`); units `mM.cm` (`mM*cm`).
+- BIDS channel types: 360 channels per recording = 240 NIRS channels + 120 MISC channels. The 240 NIRS channels are 120 `NIRSCWHBO` (`S1_D1 hbo`–`S120_D120 hbo`) and 120 `NIRSCWHBR` (`S1_D1 hbr`–`S120_D120 hbr`); the 120 MISC channels are HbT (`S1_D1 hbt`–`S120_D120 hbt`). Units `mM.cm` (`mM*cm`).
 
 ## Participants
 
@@ -77,7 +77,7 @@ Root directory:
 Subject directories `sub-01/` to `sub-14/` (one interacting dyad each). Each contains only a `nirs/` directory, with no `*_scans.tsv` at subject or `nirs/` level:
 
 - `sub-XX_coordsystem.json` and `sub-XX_optodes.tsv`, one of each per subject
-- For each task and run: `sub-XX_task-<task>[_run-<n>]_nirs.snirf` (the recording), `_nirs.json` (metadata), `_channels.tsv` (360 channels), and `_events.tsv` (event onsets)
+- For each task and run: `sub-XX_task-<task>[_run-<n>]_nirs.snirf` (the recording), `_nirs.json` (metadata), `_channels.tsv` (360 channels: 240 NIRS + 120 MISC), and `_events.tsv` (event onsets)
 - `sub-01` has five recordings: `facetoface` runs 1–2, `skype`, and `zoomface` runs 1–2. `sub-02` to `sub-14` each have six `faceviewing` runs (runs 1–6).
 
 `derivatives/neuralreport/` contains `README.md`, `dataset_description.json`, `report.html`, and `summary.json`.

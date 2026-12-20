@@ -1,3 +1,6 @@
+1.0.4	2026-12-20
+	- Removed internal provenance notes from all 83 *_nirs.json sidecars (they referenced internal working paths and were not public metadata).
+	- Clarified the README.md channel breakdown: each SNIRF has 360 channels = 240 NIRS (120 NIRSCWHBO + 120 NIRSCWHBR; NIRSChannelCount 240) + 120 MISC (HbT; MiscChannelCount 120).
 1.0.3	2026-12-20
 	- Added a File Organization section to README.md listing the root files, the per-subject nirs/ files and the derivatives/neuralreport/ files as they are on disk.
 1.0.2	2026-12-20
