@@ -27,7 +27,7 @@ Hirsch, Joy, et al. Separable processes for live in-person and zoom-like faces. 
 
 ## At a glance
 
-- **14 dyads (28 individual participants; 2 simultaneously recorded partners per dyad)**; 83 dual-brain SNIRF recordings; live in-person vs Zoom-like face-gaze paradigm; 30.303 Hz sampling rate; Shimadzu LABNIRS continuous-wave fNIRS.
+- **14 dyads (28 individual participants; 2 simultaneously recorded partners per dyad)**; 83 dual-brain SNIRF recordings; live in-person vs Zoom-like face-gaze paradigm; 30.303 Hz (30.3 Hz) sampling rate; Shimadzu LABNIRS continuous-wave fNIRS.
 
 ## Dyad scope and channel-to-partner mapping
 

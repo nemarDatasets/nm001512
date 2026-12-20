@@ -1,3 +1,6 @@
+1.0.2	2026-12-20
+	- Added explicit rounded sampling rate (30.3 Hz alongside 30.303 Hz) in README.md.
+
 1.0.1	2026-12-20
 	- Removed dead converter CodeURL and Version from GeneratedBy, cleaned release notes to remove internal references, and wrote official CC0-1.0 LICENSE text.
 
