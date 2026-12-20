@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Separable processes for live “in-person” and “zoom-like” faces",
-  "description": "Dual-brain functional near-infrared spectroscopy (fNIRS) hyperscanning data from 14 interacting dyads (28 participants) viewing live in-person faces versus video-based, Zoom-like faces. Recordings were acquired with a Shimadzu LABNIRS continuous-wave system, and the dataset provides oxygenated and deoxygenated hemoglobin concentration changes converted to BIDS-NIRS (SNIRF). It supports investigation of separable neural processes underlying live versus screen-mediated face perception and social interaction.",
-  "methods_description": "Simultaneous dual-brain fNIRS was recorded from both partners in each dyad using a Shimadzu LABNIRS continuous-wave system at about 30.3 Hz, with 60 channels per participant (120 per dyad). Tasks covered live face-to-face, face viewing, and Skype/Zoom-like face conditions. The released HbO, HbR and HbT concentration changes were converted unchanged to SNIRF.",
+  "description": "A dual-brain fNIRS hyperscanning dataset of 28 participants in 14 interacting dyads, comparing neural processing of live in-person faces with video-based (\"Zoom-like\") faces. Recordings were acquired with a Shimadzu LABNIRS continuous-wave system, and the dataset provides oxygenated and deoxygenated haemoglobin concentration changes converted to BIDS-NIRS (SNIRF) format across four face-viewing tasks.",
+  "methods_description": "Simultaneous dual-brain continuous-wave fNIRS was recorded from both partners of each dyad with a Shimadzu LABNIRS system at about 30.3 Hz. Each partner wore 40 emitters and 40 detectors, giving 60 channels per participant. Tasks contrasted live in-person face viewing with Zoom-like video viewing. The release provides HbO, HbR and HbT concentration changes.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -26,7 +26,7 @@
       "term": "hyperscanning"
     },
     {
-      "term": "face perception"
+      "term": "face processing"
     },
     {
       "term": "social interaction"
@@ -101,5 +101,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "886c357cb4377b4a61eb68838757e91197d49bab3653aa83aba4aa75c73936eb"
+  "source_hash": "f692e0155616075285fcc9bacd44e00a3434a411d50e87f20fef4c31f20079db"
 }
