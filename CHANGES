@@ -1,3 +1,5 @@
+1.0.3	2026-12-20
+	- Added a File Organization section to README.md listing the root files, the per-subject nirs/ files and the derivatives/neuralreport/ files as they are on disk.
 1.0.2	2026-12-20
 	- Added explicit rounded sampling rate (30.3 Hz alongside 30.303 Hz) in README.md.
 

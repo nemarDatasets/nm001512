@@ -64,3 +64,20 @@ CC0-1.0, see LICENSE file.
 ## What was left out
 
 - Original Dryad archive contained 137 CSV files plus other metadata; of those, 83 signal tables were converted, 54 additional CSVs (EEGdata, datatable.csv, *_origin.csv, *_other.csv) and other supplementary files were left out as they are not fNIRS recordings but behavioral/other data tables; they remain available from Dryad DOI.
+
+## File Organization
+
+Root directory:
+
+- `dataset_description.json`, `participants.tsv`, `participants.json`, `CHANGES`, `LICENSE` (CC0-1.0), `README.md`
+- `task-facetoface_events.json`, `task-faceviewing_events.json`, `task-skype_events.json`, `task-zoomface_events.json` (event-code sidecars for the four tasks)
+- `.bidsignore`, `.gitattributes`, `.gitignore`, `.github/workflows/` (three CI workflow files), `.nemar/metadata.json` (repository metadata)
+- `derivatives/neuralreport/` (automated quality-control report; see its own `README.md`)
+
+Subject directories `sub-01/` to `sub-14/` (one interacting dyad each). Each contains only a `nirs/` directory, with no `*_scans.tsv` at subject or `nirs/` level:
+
+- `sub-XX_coordsystem.json` and `sub-XX_optodes.tsv`, one of each per subject
+- For each task and run: `sub-XX_task-<task>[_run-<n>]_nirs.snirf` (the recording), `_nirs.json` (metadata), `_channels.tsv` (360 channels), and `_events.tsv` (event onsets)
+- `sub-01` has five recordings: `facetoface` runs 1–2, `skype`, and `zoomface` runs 1–2. `sub-02` to `sub-14` each have six `faceviewing` runs (runs 1–6).
+
+`derivatives/neuralreport/` contains `README.md`, `dataset_description.json`, `report.html`, and `summary.json`.
