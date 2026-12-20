@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Separable processes for live “in-person” and “zoom-like” faces",
-  "description": "Dual-brain functional near-infrared spectroscopy (fNIRS) hyperscanning data from 14 interacting dyads (28 participants) viewing a partner's face either live in person or through a video (Zoom-like) display. The BIDS-NIRS (SNIRF) copy contains 83 recordings acquired with a Shimadzu LABNIRS continuous-wave system. Each recording contains both simultaneously recorded partners. The data are derived oxygenated and deoxygenated haemoglobin (HbO/HbR) concentration changes, as released by the depositors and converted unchanged. It supports comparison of neural processes underlying live in-person versus Zoom-like face processing.",
-  "methods_description": "Simultaneous dual-brain recordings with a Shimadzu LABNIRS continuous-wave fNIRS system at 30.303 Hz. Each partner wore 40 emitters and 40 detectors, giving 60 channels per participant. Tasks included live face-to-face and Zoom-like face viewing. Released HbO/HbR concentration changes were converted unchanged from CSV tables to SNIRF.",
+  "description": "A dual-brain fNIRS hyperscanning dataset of 14 interacting dyads (28 participants) viewing live in-person faces versus video-based, Zoom-like faces. Recordings were made with a Shimadzu LABNIRS continuous-wave system and contain oxygenated and deoxygenated haemoglobin concentration changes from both partners at 30.3 Hz. The data are converted to BIDS-NIRS (SNIRF) from the public Dryad release and support study of the separable neural processes underlying live and screen-mediated face perception.",
+  "methods_description": "Simultaneous dual-brain recordings with a Shimadzu LABNIRS continuous-wave fNIRS system at about 30.3 Hz. Each partner wore 40 emitters and 40 detectors, giving 60 channels per participant (120 per dyad). Tasks included live face-to-face viewing and Zoom-like video face viewing. Released HbO and HbR concentration changes were converted from CSV tables to SNIRF without further filtering or resampling.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -26,22 +26,25 @@
       "term": "hyperscanning"
     },
     {
-      "term": "face processing"
+      "term": "face perception"
     },
     {
       "term": "social interaction"
     },
     {
-      "term": "dual-brain"
+      "term": "dual-brain imaging"
     },
     {
-      "term": "Zoom"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "near-infrared spectroscopy"
-    },
-    {
-      "term": "hemoglobin"
+      "term": "Face",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005149"
     }
   ],
   "related_identifiers": [
@@ -104,5 +107,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "6e4e769b520b4aca6915babbe051aa87ca084d1c5af61a4f031bfdc65808ba82"
+  "source_hash": "ecedd963b8eb2e91a7f4be3a2c0d7a7f4843cc7a3a5d5ff66949431e96b63a6a"
 }
