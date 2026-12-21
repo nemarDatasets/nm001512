@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Separable processes for live “in-person” and “zoom-like” faces",
-  "description": "A dual-brain fNIRS hyperscanning dataset of 28 participants in 14 interacting dyads, comparing neural processing of live in-person faces with video-based (\"Zoom-like\") faces. Recordings were acquired with a Shimadzu LABNIRS continuous-wave system, and the dataset provides oxygenated and deoxygenated haemoglobin concentration changes converted to BIDS-NIRS (SNIRF) format across four face-viewing tasks.",
-  "methods_description": "Simultaneous dual-brain continuous-wave fNIRS was recorded from both partners of each dyad with a Shimadzu LABNIRS system at about 30.3 Hz. Each partner wore 40 emitters and 40 detectors, giving 60 channels per participant. Tasks contrasted live in-person face viewing with Zoom-like video viewing. The release provides HbO, HbR and HbT concentration changes.",
+  "description": "A dual-brain fNIRS hyperscanning dataset from 14 interacting dyads (28 participants) comparing neural processing of live in-person faces with video-based \"Zoom-like\" faces. Recordings were acquired with a Shimadzu LABNIRS continuous-wave system at about 30.3 Hz and are provided in BIDS-NIRS (SNIRF) format. They contain oxygenated, deoxygenated and total haemoglobin concentration changes across four face-viewing tasks.",
+  "methods_description": "Simultaneous dual-brain continuous-wave fNIRS was recorded with a Shimadzu LABNIRS system at 30.303 Hz. Each partner wore 40 emitters and 40 detectors, giving 60 channels per participant. Dyads performed live in-person and Zoom-like face-gaze tasks. Released HbO, HbR and HbT concentration tables were converted unchanged to SNIRF.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -32,7 +32,7 @@
       "term": "social interaction"
     },
     {
-      "term": "dual-brain"
+      "term": "live face viewing"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -101,5 +101,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "f692e0155616075285fcc9bacd44e00a3434a411d50e87f20fef4c31f20079db"
+  "source_hash": "d7bfdcd0e1351821400f677525504f709f860a464d9174fdcd39a90c4a34a89e"
 }
