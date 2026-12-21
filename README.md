@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001512-blue)](https://doi.org/10.82901/nemar.nm001512)
+
 # Separable processes for live “in-person” and “zoom-like” faces
 
 NEMAR copy of a public fNIRS data release measuring live in-person vs Zoom-like face processing, converted to BIDS-NIRS.
